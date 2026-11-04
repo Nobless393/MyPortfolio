@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Portafolio de Jason Alexander Castillo Rojas — Desarrollador Backend .NET y C#" />
   <title>Jason Alexander Castillo Rojas · Backend Developer (.NET)</title>
+  <link rel="canonical" href="https://nobless393.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nobless393.github.io/" />
+  <meta property="og:title" content="Alexander Castillo · Backend Developer (.NET)" />
+  <meta property="og:description" content="Desarrollador backend C# / .NET con más de 3 años de experiencia. Disponible para freelance y trabajo remoto." />
+  <meta property="og:image" content="https://nobless393.github.io/img/perfil.jpg" />
+  <meta name="twitter:card" content="summary" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙</text></svg>" />
 </head>
@@ -36,6 +43,7 @@
       <img class="hero__avatar" src="img/perfil.jpg" alt="Foto de Jason Alexander Castillo Rojas" width="170" height="170" />
       <h1 class="hero__title" data-i18n="hero.title">Hola, soy Jason Alexander<br />Castillo Rojas</h1>
       <div class="hero__role">Backend Developer · C# / .NET</div>
+      <p class="hero__availability"><span class="hero__dot" aria-hidden="true"></span><span data-i18n="hero.availability">Disponible para freelance y trabajo remoto</span></p>
       <p class="hero__tagline" data-i18n="hero.tagline">
         Desarrollador backend enfocado en aplicaciones web escalables con C#, .NET y
         Entity Framework, apoyadas en bases de datos SQL. Con experiencia en contabilidad
@@ -48,7 +56,6 @@
         <span class="chip">ASP.NET Core Web API</span>
         <span class="chip">Entity Framework Core</span>
         <span class="chip">SQL Server</span>
-        <span class="chip">React + TypeScript</span>
         <span class="chip">Docker</span>
       </div>
       <div class="hero__actions">
@@ -112,12 +119,12 @@
   <section class="section" id="proyectos">
     <div class="container">
       <h2 class="section__title" data-i18n="projects.title">Proyectos</h2>
-      <p class="section__sub" data-i18n="projects.sub">Proyecto destacado: un sistema completo backend + frontend.</p>
+      <p class="section__sub" data-i18n="projects.sub">Proyecto destacado: una API REST en .NET 8 con arquitectura limpia.</p>
 
       <article class="featured reveal">
         <div class="featured__header">
           <div>
-            <span class="featured__tag" data-i18n="featured.tag">Proyecto destacado · Full-stack</span>
+            <span class="featured__tag" data-i18n="featured.tag">Proyecto destacado · Backend .NET</span>
             <h3 class="featured__title"><a href="https://github.com/Nobless393/DanzaBogota" target="_blank" rel="noopener">DanzaBogota</a></h3>
           </div>
           <a href="https://github.com/Nobless393/DanzaBogota" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
@@ -162,13 +169,12 @@
             <div>
               <h4>Backend — .NET 8 Web API</h4>
               <ul>
-                <li data-i18n="featured.backend.i1">Arquitectura limpia en capas (Application, Domain, Infrastructure, Transversal)</li>
-                <li data-i18n="featured.backend.i2">Auth JWT con ASP.NET Core Identity y roles personalizados</li>
-                <li data-i18n="featured.backend.i3">EF Core con migraciones y seeding de datos de referencia</li>
-                <li data-i18n="featured.backend.i4">Validación con FluentValidation y filtro global de validación</li>
-                <li data-i18n="featured.backend.i5">Logging con Serilog y middleware global de excepciones</li>
-                <li data-i18n="featured.backend.i6">10+ controllers: Auth, Events, Groups, Participants, Inscriptions, Comments y más</li>
-                <li data-i18n="featured.backend.i7">Documentación con Swagger / OpenAPI</li>
+                <li data-i18n="featured.backend.i1">Arquitectura limpia en capas (Domain, Application, Infrastructure, Transversal y WebApi)</li>
+                <li data-i18n="featured.backend.i2">Auth JWT con ASP.NET Core Identity y roles personalizados (Admin, Gestor, Grupo)</li>
+                <li data-i18n="featured.backend.i3">EF Core con migraciones y seeding de datos de referencia (localidades, categorías, tipos de evento)</li>
+                <li data-i18n="featured.backend.i4">Repositorio genérico e inyección de dependencias organizada por capa</li>
+                <li data-i18n="featured.backend.i5">9 controllers REST: Auth, Users, Events, EventTypes, Groups, Participants, Inscriptions, Categories y Localities</li>
+                <li data-i18n="featured.backend.i6">Documentación con Swagger / OpenAPI</li>
               </ul>
             </div>
             <div>
@@ -187,24 +193,9 @@
           <ul class="featured__list">
             <li data-i18n="featured.list.i1">Proyecto de tesis — Ingeniería en Sistemas (UNAD)</li>
             <li data-i18n="featured.list.i2">Backend y frontend desplegables por separado, con proxy de desarrollo en Vite</li>
-            <li data-i18n="featured.list.i3">Semilla con datos de prueba y credenciales de administrador</li>
           </ul>
         </div>
       </article>
-
-      <!-- Proyectos futuros (relleno) -->
-      <div class="projects-grid">
-        <div class="project-card reveal">
-          <h3 class="project-card__title" data-i18n="upcoming.title">Próximo proyecto</h3>
-          <p class="project-card__desc" data-i18n="upcoming.desc1">Aquí mostraré mi siguiente proyecto backend con .NET.</p>
-          <p class="project-card__note" data-i18n="upcoming.note">En construcción — se agregará pronto.</p>
-        </div>
-        <div class="project-card reveal">
-          <h3 class="project-card__title" data-i18n="upcoming.title">Próximo proyecto</h3>
-          <p class="project-card__desc" data-i18n="upcoming.desc2">Más ejemplos de APIs, microservicios o herramientas de automatización.</p>
-          <p class="project-card__note" data-i18n="upcoming.note">En construcción — se agregará pronto.</p>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -212,7 +203,7 @@
   <section class="section" id="experiencia">
     <div class="container">
       <h2 class="section__title" data-i18n="experience.title">Experiencia</h2>
-      <p class="section__sub" data-i18n="experience.sub">Trayectoria profesional como desarrollador y en áreas de negocio.</p>
+      <p class="section__sub" data-i18n="experience.sub">Más de 3 años como desarrollador .NET, con una base previa en procesos de negocio.</p>
 
       <div class="exp-item">
         <h3 class="exp-item__title" data-i18n="experience.finanzauto.title">Desarrollador Junior — Finanzauto S.A.</h3>
@@ -233,21 +224,12 @@
         </p>
       </div>
 
-      <div class="exp-item">
-        <h3 class="exp-item__title" data-i18n="experience.iq.title">Operador I — IQ Outsourcing</h3>
-        <div class="exp-item__period" data-i18n="experience.iq.period">Jul 2017 · Dic 2021</div>
-        <p class="exp-item__desc" data-i18n="experience.iq.desc">
-          Digitación y gestión de cuentas médicas, homologación, control de calidad según
-          manuales tarifarios ISS y SOAT, análisis de glosas y apoyo administrativo.
-        </p>
-      </div>
-
-      <div class="exp-item">
-        <h3 class="exp-item__title" data-i18n="experience.carvajal.title">Auxiliar Operativo — Carvajal S.A.</h3>
-        <div class="exp-item__period" data-i18n="experience.carvajal.period">Dic 2016 · Abr 2017</div>
-        <p class="exp-item__desc" data-i18n="experience.carvajal.desc">
-          Digitación de cuentas médicas, indexación, homologación, control de calidad y
-          manejo de la plataforma OnBase.
+      <div class="exp-item exp-item--compact">
+        <h3 class="exp-item__title" data-i18n="experience.prev.title">Experiencia previa — Facturación médica y procesos administrativos</h3>
+        <div class="exp-item__period" data-i18n="experience.prev.period">2016 · 2021 · IQ Outsourcing y Carvajal S.A.</div>
+        <p class="exp-item__desc" data-i18n="experience.prev.desc">
+          Gestión y control de calidad de cuentas médicas (manuales ISS y SOAT), análisis de glosas
+          y manejo de OnBase. Me dio una base sólida en procesos de negocio y calidad de datos.
         </p>
       </div>
     </div>
@@ -258,7 +240,7 @@
     <div class="container">
       <div class="contact__box reveal">
         <h2 class="section__title" data-i18n="contact.title">Contacto</h2>
-        <p class="contact__intro" data-i18n="contact.intro">¿Tienes un proyecto en mente o buscas un desarrollador .NET? Hablemos.</p>
+        <p class="contact__intro" data-i18n="contact.intro">¿Necesitas una API, mantener un sistema .NET o reforzar tu equipo? Hablemos.</p>
         <div class="contact__actions">
           <a class="btn btn--primary" href="mailto:Alexc312@hotmail.com">
             <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -278,7 +260,7 @@
           </a>
         </div>
         <div class="contact__badges">
-          <span class="chip">Colombia · España</span>
+          <span class="chip"><span data-i18n="contact.badge.i1">Valencia, España · Remoto</span></span>
           <span class="chip" data-i18n="contact.badge.i2">Español · Nativo</span>
           <span class="chip">English · B2</span>
         </div>

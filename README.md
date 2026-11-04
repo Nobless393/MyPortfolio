@@ -1,67 +1,47 @@
 # Portfolio — Jason Alexander Castillo Rojas
 
-Portafolio estático para **GitHub Pages**. Sin build tools ni dependencias: HTML + CSS + JS vanilla.
+Portafolio estático de un desarrollador backend C# / .NET, pensado para **GitHub Pages**.
+Sin build tools ni dependencias: HTML + CSS + JS vanilla, en español e inglés.
 
 ## Estructura
 
 ```
-portfolio/
-├── index.html        Página principal (estructura y contenido)
+├── index.html        Página principal (estructura y contenido en español)
 ├── css/
-│   └── styles.css    Todos los estilos (variables, componentes, responsive)
+│   └── styles.css    Estilos (variables, componentes, responsive)
 ├── js/
-│   └── main.js       Interacciones (navbar scroll, menú móvil, scroll-spy, reveal)
-├── img/
-│   └── perfil.jpg    Foto de perfil (reemplázala si quieres otra)
-└── README.md
+│   ├── i18n.js       Textos ES / EN y selector de idioma
+│   └── main.js       Navbar, menú móvil, scroll-spy, animaciones, año del footer
+└── img/
+    └── perfil.jpg    Foto de perfil (340×340 px, optimizada)
 ```
-
-## Funcionalidades JS
-
-- Navbar con sombra al hacer scroll.
-- Menú hamburguesa en móvil.
-- Scroll-spy: resalta el enlace de la sección visible.
-- Aparición suave de bloques (respeta `prefers-reduced-motion`).
-- Año actual automático en el footer.
 
 ## Publicar en GitHub Pages
 
-Para tener tu portafolio en `https://Nobless393.github.io`:
+**Opción recomendada — URL corta `https://nobless393.github.io`:**
 
-1. **Crea un repo** en GitHub llamado exactamente: `Nobless393.github.io`
-   (GitHub lo usa como URL de tu sitio personal).
-2. Sube los archivos al repo:
+1. En GitHub, entra a este repo → **Settings → General** y renómbralo a `Nobless393.github.io`.
+2. Ve a **Settings → Pages**, en *Source* elige **Deploy from a branch**, rama `main`, carpeta `/ (root)`.
+3. En 1-2 minutos el sitio estará en **https://nobless393.github.io**.
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/Nobless393/Nobless393.github.io.git
-   git push -u origin main
-   ```
+**Si prefieres mantener el nombre `MyPortfolio`:** activa Pages igual (paso 2) y el sitio quedará en
+`https://nobless393.github.io/MyPortfolio/`. En ese caso cambia la URL de las etiquetas
+`canonical`, `og:url` y `og:image` en `index.html`.
 
-3. GitHub publica automáticamente la rama `main`. En 1-2 minutos tu sitio estará en:
-   **https://Nobless393.github.io**
+## Editar textos
 
-## Cambiar el LinkedIn
+Todo texto traducible tiene un atributo `data-i18n="clave"` en `index.html` y su traducción en
+`js/i18n.js` (bloques `es` y `en`). Si cambias un texto, cámbialo en los dos idiomas.
 
-El botón de LinkedIn apunta a un placeholder. Crea tu perfil y actualiza el enlace en
-`index.html` (sección contacto).
+## Agregar proyectos
 
-## Agregar más proyectos
-
-Cada proyecto nuevo se agrega como tarjeta en la sección `#proyectos`:
-
-- **Destacado:** copia la estructura del `<article class="featured">`.
-- **Secundario:** copia un `<div class="project-card">`.
+Copia la estructura del `<article class="featured">` en la sección `#proyectos` y añade sus claves
+en `js/i18n.js`. Enlaza solo repos públicos con README y código actualizado en la rama principal.
 
 ## Vista previa local
-
-Abre `index.html` directamente en tu navegador (doble clic) o sirve la carpeta:
 
 ```bash
 python -m http.server 8000
 ```
 
-> Puedes borrar las tarjetas "Próximo proyecto" cuando agregues tus proyectos reales.
+Y abre `http://localhost:8000`.
