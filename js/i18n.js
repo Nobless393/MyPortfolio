@@ -23,6 +23,7 @@
       "hero.actions.projects": "Ver proyectos",
       "hero.actions.contact": "Contáctame",
       "hero.actions.cv": "Descargar CV",
+      "hero.actions.cv.href": "cv/CV-Jason-Alexander-Castillo.pdf",
       "hero.status": "Disponible para trabajo remoto y freelance · Colombia / Europa",
 
       "skills.sub": "Tecnologías y herramientas que uso día a día.",
@@ -90,6 +91,7 @@
       "hero.actions.projects": "View projects",
       "hero.actions.contact": "Contact me",
       "hero.actions.cv": "Download CV",
+      "hero.actions.cv.href": "cv/CV-Jason-Alexander-Castillo-EN.pdf",
       "hero.status": "Open to remote and freelance work · Colombia / Europe",
 
       "skills.sub": "Technologies and tools I use every day.",
