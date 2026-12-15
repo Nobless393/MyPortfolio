@@ -100,4 +100,18 @@
      ------------------------------------------------------------------------ */
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ------------------------------------------------------------------------
+     6. Botón "Descargar CV": solo se muestra si el PDF existe en /cv
+     ------------------------------------------------------------------------ */
+  const cvLink = document.querySelector("[data-cv-link]");
+  if (cvLink && window.fetch) {
+    fetch(cvLink.getAttribute("href"), { method: "HEAD" })
+      .then((res) => {
+        if (res.ok) cvLink.hidden = false;
+      })
+      .catch(() => {
+        /* sin PDF o abierto como archivo local: el botón sigue oculto */
+      });
+  }
 })();

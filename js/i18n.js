@@ -19,10 +19,11 @@
       "nav.contact": "Contacto",
 
       "hero.title": "Hola, soy Jason Alexander<br />Castillo Rojas",
-      "hero.availability": "Disponible para freelance y trabajo remoto",
       "hero.tagline": "Desarrollador backend enfocado en aplicaciones web escalables con C#, .NET y Entity Framework, apoyadas en bases de datos SQL. Con experiencia en contabilidad y finanzas que me permite entender procesos de negocio y traducirlos en soluciones tecnológicas eficientes.",
       "hero.actions.projects": "Ver proyectos",
       "hero.actions.contact": "Contáctame",
+      "hero.actions.cv": "Descargar CV",
+      "hero.status": "Disponible para trabajo remoto y freelance · Colombia / Europa",
 
       "skills.sub": "Tecnologías y herramientas que uso día a día.",
       "skills.data.title": "Datos",
@@ -69,7 +70,7 @@
       "contact.title": "Contacto",
       "contact.intro": "¿Necesitas una API, mantener un sistema .NET o reforzar tu equipo? Hablemos.",
       "contact.email": "Escríbeme",
-      "contact.wa.href": "https://wa.me/573227869726?text=Hola%20Alexander%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo",
+      "contact.wa.href": "https://wa.me/34634054360?text=Hola%20Alexander%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20contigo",
       "contact.badge.i1": "Valencia, España · Remoto",
       "contact.badge.i2": "Español · Nativo",
 
@@ -85,10 +86,11 @@
       "nav.contact": "Contact",
 
       "hero.title": "Hi, I'm Jason Alexander<br />Castillo Rojas",
-      "hero.availability": "Available for freelance and remote work",
       "hero.tagline": "Backend developer focused on scalable web applications with C#, .NET and Entity Framework, backed by SQL databases. With experience in accounting and finance that lets me understand business processes and turn them into efficient technical solutions.",
       "hero.actions.projects": "View projects",
       "hero.actions.contact": "Contact me",
+      "hero.actions.cv": "Download CV",
+      "hero.status": "Open to remote and freelance work · Colombia / Europe",
 
       "skills.sub": "Technologies and tools I use every day.",
       "skills.data.title": "Data",
@@ -135,7 +137,7 @@
       "contact.title": "Contact",
       "contact.intro": "Need an API, help maintaining a .NET system or an extra developer on your team? Let's talk.",
       "contact.email": "Email me",
-      "contact.wa.href": "https://wa.me/573227869726?text=Hi%20Alexander%2C%20I%20saw%20your%20portfolio%20and%20I%20want%20to%20talk%20to%20you",
+      "contact.wa.href": "https://wa.me/34634054360?text=Hi%20Alexander%2C%20I%20saw%20your%20portfolio%20and%20I%20want%20to%20talk%20to%20you",
       "contact.badge.i1": "Valencia, Spain · Remote",
       "contact.badge.i2": "Spanish · Native",
 
