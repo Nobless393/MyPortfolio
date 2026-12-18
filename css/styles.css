@@ -786,3 +786,8 @@ img {
     scroll-behavior: auto;
   }
 }
+
+/* Varios proyectos destacados seguidos */
+.featured + .featured {
+  margin-top: 2.5rem;
+}

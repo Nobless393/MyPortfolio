@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://nobless393.github.io/MyPortfolio/img/og-image.jpg" />
 
-  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="css/styles.css?v=3" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚙</text></svg>" />
 </head>
 <body>
@@ -128,7 +128,84 @@
   <section class="section" id="proyectos">
     <div class="container">
       <h2 class="section__title" data-i18n="projects.title">Proyectos</h2>
-      <p class="section__sub" data-i18n="projects.sub">Proyecto destacado: una API REST en .NET 8 con arquitectura limpia.</p>
+      <p class="section__sub" data-i18n="projects.sub">Proyectos completos con backend en .NET 8, arquitectura limpia y frontend en React.</p>
+
+      <article class="featured reveal">
+        <div class="featured__header">
+          <div>
+            <span class="featured__tag" data-i18n="lp.tag">Proyecto destacado · .NET 8 + React</span>
+            <h3 class="featured__title"><a href="https://github.com/Nobless393/LandingPages-API" target="_blank" rel="noopener">LandingPages</a></h3>
+          </div>
+          <a href="https://github.com/Nobless393/LandingPages-API" target="_blank" rel="noopener" class="btn btn--outline">GitHub</a>
+        </div>
+        <div class="featured__body">
+          <p data-i18n="lp.desc">
+            Plataforma para gestionar campañas de marketing, landing pages y los leads que llegan
+            desde sus formularios, con un pequeño CRM para que los asesores sigan cada contacto.
+            API REST en .NET 8 con arquitectura limpia y CQRS, y una interfaz web en React con
+            landing pública y panel de gestión por roles.
+          </p>
+
+          <div class="featured__tech">
+            <span class="chip">C#</span>
+            <span class="chip">.NET 8</span>
+            <span class="chip">Clean Architecture</span>
+            <span class="chip">MediatR (CQRS)</span>
+            <span class="chip">EF Core</span>
+            <span class="chip">SQL Server</span>
+            <span class="chip">JWT + Refresh tokens</span>
+            <span class="chip">FluentValidation</span>
+            <span class="chip">xUnit</span>
+            <span class="chip">Docker</span>
+            <span class="chip">GitHub Actions</span>
+            <span class="chip">React 18</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">TanStack Query</span>
+            <span class="chip">Vitest</span>
+          </div>
+
+          <div class="featured__why">
+            <h4 data-i18n="lp.why.title">¿Por qué este proyecto?</h4>
+            <p data-i18n="lp.why.body">
+              Quería construir de principio a fin un sistema como los que se usan en empresas reales:
+              un formulario público que capta clientes potenciales, un aviso por email a los asesores
+              y un panel donde cada rol ve y hace solo lo que le corresponde. Lo traté como un producto:
+              con seguridad, pruebas automatizadas, integración continua y despliegue con Docker.
+            </p>
+          </div>
+
+          <div class="featured__split">
+            <div>
+              <h4>Backend — .NET 8 Web API</h4>
+              <ul>
+                <li data-i18n="lp.backend.i1">Clean Architecture (Domain, Application, Contracts, Persistence, Api) con CQRS y MediatR</li>
+                <li data-i18n="lp.backend.i2">JWT con refresh tokens rotados, bloqueo por intentos fallidos y API key para los formularios públicos</li>
+                <li data-i18n="lp.backend.i3">4 roles (Admin, Manager, Designer, Agent) con políticas de autorización por endpoint</li>
+                <li data-i18n="lp.backend.i4">Máquina de estados para los leads, con historial de gestiones y asignación a asesores</li>
+                <li data-i18n="lp.backend.i5">Minimal APIs con Carter, validación con FluentValidation y patrón Result mapeado a códigos HTTP</li>
+                <li data-i18n="lp.backend.i6">Rate limiting, avisos por email (SMTP) y validación de imágenes sin librerías externas</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Frontend — React + TypeScript</h4>
+              <ul>
+                <li data-i18n="lp.frontend.i1">Landing pública que dibuja su formulario a partir de un esquema JSON guardado en la API</li>
+                <li data-i18n="lp.frontend.i2">Panel de gestión con login JWT y renovación automática del token</li>
+                <li data-i18n="lp.frontend.i3">Editor de formularios con vista previa en vivo</li>
+                <li data-i18n="lp.frontend.i4">Gestión de leads: filtros, ficha, historial, cambios de estado y asignación</li>
+                <li data-i18n="lp.frontend.i5">Rutas protegidas por rol: cada usuario ve solo lo que la API le permite</li>
+                <li data-i18n="lp.frontend.i6">TanStack Query para datos del servidor y pruebas con Vitest y Testing Library</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="featured__list">
+            <li data-i18n="lp.list.i1">188 pruebas automatizadas en el backend (unitarias e integración) con ~93 % de cobertura</li>
+            <li data-i18n="lp.list.i2">Integración continua con GitHub Actions para la API y el frontend en cada push</li>
+            <li data-i18n="lp.list.i3">Arranque con Docker Compose (API + SQL Server) y datos de ejemplo para probarlo en minutos</li>
+          </ul>
+        </div>
+      </article>
 
       <article class="featured reveal">
         <div class="featured__header">
@@ -284,7 +361,7 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=2"></script>
-  <script src="js/main.js?v=2"></script>
+  <script src="js/i18n.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
 </body>
 </html>
